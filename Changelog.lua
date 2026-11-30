@@ -3,6 +3,27 @@ local _, ns = ...
 
 ns.CHANGELOG = {
 	{
+		version = "0.1.0",
+		sections = {
+			{
+				title = "Minor Changes",
+				entries = {
+					"Open the configured wheel from a macro with /click RadialBarsOpen, without toggling or selecting a slot.",
+					"Add a live, hover-only preview of the selected action bar inside settings. Inspect artwork and names without using actions; the floating placement preview remains available.",
+					"Fill radial slices with masked ability artwork and adjust slice icon zoom independently of the wheel's hit targets.",
+					"Group settings into Action bar, Activation, Placement, Wheel layout, and Visibility sections, with wrapped controls that stay reachable in narrow or short Options windows.",
+				},
+			},
+			{
+				title = "Patch Changes",
+				entries = {
+					"Add a Changelog page under Options > AddOns > Radial Bars that lists what changed in each version, including every paragraph of release notes.",
+					"Keep all settings reachable by scrolling when the options window is short.",
+				},
+			},
+		},
+	},
+	{
 		version = "0.0.1",
 		sections = {
 			{
